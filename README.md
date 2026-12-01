@@ -313,4 +313,4 @@ Future Projects:
   <img src="assets/footer.svg" width="100%" alt="Soham Parab Footer" />
 </p>
 
-.
+
